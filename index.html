@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clutch Up Golf · Score the games you play with your friends</title>
-<meta name="description" content="Score your group’s games live on everyone’s phone. Nassau, skins, match play, scrambles and more, plus trips, cups and a running record against every friend.">
+<meta name="description" content="Focus on your game. Clutch Up scores your group’s games live on everyone’s phone: Nassau, skins, match play, scrambles and more, plus golf trips with shared bills, season leagues and the Stableford Points Race.">
 <meta property="og:title" content="Clutch Up Golf">
-<meta property="og:description" content="Your group’s games, scored live. And remembered.">
-<meta property="og:image" content="img/results.jpg">
+<meta property="og:description" content="Focus on your game. We’ll take care of the rest.">
+<meta property="og:image" content="img/app-results.jpg">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -41,6 +41,8 @@
   /* Hero */
   .hero { background: radial-gradient(1200px 500px at 80% -10%, #1F5A3D 0%, var(--green) 55%); color: #fff; overflow: hidden; }
   .hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; padding-top: 64px; padding-bottom: 72px; }
+  .h1b { font-family: Outfit, sans-serif; font-size: clamp(26px, 3.4vw, 40px); font-weight: 700; margin: -6px 0 18px; }
+  .h1b em { color: var(--gold-light); font-style: italic; }
   .eyebrow { color: var(--gold-light); font-weight: 700; letter-spacing: .22em; font-size: 13px; text-transform: uppercase; font-family: Outfit, sans-serif; }
   .hero h1 { font-size: clamp(42px, 6vw, 72px); line-height: 1.02; margin: 14px 0 18px; font-weight: 800; }
   .hero h1 em { font-style: normal; background: linear-gradient(90deg, var(--gold-light), var(--gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -105,6 +107,7 @@
   footer a:first-child { margin-left: 0; }
 
   @media (max-width: 900px) {
+    footer a { margin: 0 16px 6px 0; display: inline-block; }
     nav .links { display: none; }
     .hero .wrap { grid-template-columns: 1fr; padding-top: 44px; }
     .phones { height: 400px; }
@@ -139,8 +142,9 @@
   <div class="wrap">
     <div>
       <div class="eyebrow">For your regular group</div>
-      <h1>Settle it<br>on the <em>course.</em></h1>
-      <p class="lead">Your group’s games, scored live on everyone’s phone. Nassau, skins, a two-man scramble, whatever you’re playing this weekend. When it’s over, it’s on the record.</p>
+      <h1>Focus on<br>your game.</h1>
+      <p class="h1b"><em>We’ll take care of the rest.</em></p>
+      <p class="lead">Keeping score is a chore. Clutch Up does it for your whole group: every match, bet and handicap stroke, live on everyone’s phone. Trips, seasons and the bills too. When it’s over, the story of the round is written for you.</p>
       <div class="cta">
         <a class="btn gold app" href="/app/">Take me to the app <span aria-hidden="true">→</span></a>
         <a class="soon" href="https://apps.apple.com/app/id6833343717" aria-label="Download on the App Store">
@@ -151,8 +155,8 @@
       </div>
     </div>
     <div class="phones" aria-hidden="true">
-      <div class="phone a"><img src="img/live.jpg" alt=""></div>
-      <div class="phone b"><img src="img/results.jpg" alt=""></div>
+      <div class="phone a"><img src="img/app-hole18.jpg" alt=""></div>
+      <div class="phone b"><img src="img/app-results.jpg" alt=""></div>
     </div>
   </div>
 </header>
@@ -164,11 +168,11 @@
     <p class="sub">No more adding up the card in the parking lot. Clutch Up handles the strokes, the presses and the points, and remembers who won.</p>
     <div class="grid" style="text-align:left">
       <div class="card"><div class="icon">⛳</div><h3>Whatever you’re playing</h3><p>Nassau with presses, skins, wolf, Vegas, best ball, a Horserace. Handicap strokes land on the right holes without anyone counting.</p></div>
-      <div class="card"><div class="icon">⚡</div><h3>Everyone sees it live</h3><p>Put in a score and the whole group has it. Lose signal on the back nine and it catches up once you’re back.</p></div>
-      <div class="card"><div class="icon">🏆</div><h3>Trips, cups &amp; seasons</h3><p>Running a buddies trip or your own Ryder Cup? Pick the teams once and the points add up as you play.</p></div>
-      <div class="card"><div class="icon">✍️</div><h3>The story afterward</h3><p>Every match gets a short write-up: who jumped out early, who came back, and the hole where it turned.</p></div>
-      <div class="card"><div class="icon">⚔️</div><h3>Your record against everyone</h3><p>Every match counts toward your record against each friend. Next time someone says they own you, check.</p></div>
-      <div class="card"><div class="icon">📷</div><h3>Any course</h3><p>Playing somewhere new? Take a photo of the scorecard and the course is set up, tees and slope included.</p></div>
+      <div class="card"><div class="icon">⚡</div><h3>Everyone sees it live</h3><p>Tap a score for par, then − or + to adjust. The whole group has it straight away, and if you lose signal on the back nine it catches up once you’re back.</p></div>
+      <div class="card"><div class="icon">✈️</div><h3>Golf trips</h3><p>Plan the rounds, pick fair teams by handicap, and the standings keep themselves from the first tee to the last putt.</p></div>
+      <div class="card"><div class="icon">💵</div><h3>Split the bills</h3><p>Log the house, the green fees and dinner as you go. Everyone sees what they owe, and the fewest payments settle the trip.</p></div>
+      <div class="card"><div class="icon">🏆</div><h3>Seasons &amp; the Points Race</h3><p>A weekly league, or a Stableford Points Race all season long. Best rounds count, and at the end you crown a champion.</p></div>
+      <div class="card"><div class="icon">✍️</div><h3>The story afterward</h3><p>Every round, trip and season gets its own write-up: who jumped out early, who came back, and the hole where it turned.</p></div>
     </div>
   </div>
 </section>
@@ -178,29 +182,47 @@
     <div class="show">
       <div class="text">
         <div class="kicker">On the course</div>
-        <h3>Put in a score. See who’s up.</h3>
+        <h3>Tap for par. See who’s up.</h3>
         <p>Each hole shows the ball that counts and who took it. Every match in the group sits up top, so nobody has to ask how they stand.</p>
-        <ul><li>Net or gross, off the low man or full handicaps</li><li>Anyone in the group can keep score</li><li>Works fine with no signal</li></ul>
+        <ul><li>Tap a score for par, then − or + to adjust</li><li>Net or gross, off the low man or full handicaps</li><li>Anyone in the group can keep score, even with no signal</li></ul>
       </div>
-      <div class="shot"><div class="phone"><img src="img/live.jpg" alt="Live scoring in Clutch Up Golf"></div></div>
+      <div class="shot"><div class="phone"><img src="img/app-scoring.jpg" alt="Scoring a hole in Clutch Up Golf"></div></div>
     </div>
     <div class="show flip">
       <div class="text">
         <div class="kicker">After the round</div>
         <h3>Then argue about it over a beer.</h3>
-        <p>Who won, by how much, and how it happened. Go back through any match hole by hole, then drop the result in the group chat.</p>
-        <ul><li>Everyone’s card, front, back and total</li><li>A short recap of every match</li><li>Share it in one tap</li></ul>
+        <p>Who won, by how much, and who owes who. The story of the round, its highs and its lows, is written up for you.</p>
+        <ul><li>Results and bets the moment you finish</li><li>Everyone’s card, front, back and total</li><li>Share it to the group chat in one tap</li></ul>
       </div>
-      <div class="shot"><div class="phone"><img src="img/match.jpg" alt="Match details and story"></div></div>
+      <div class="shot"><div class="phone"><img src="img/app-story.jpg" alt="Results and the story of the round"></div></div>
     </div>
     <div class="show">
       <div class="text">
-        <div class="kicker">Trips &amp; seasons</div>
+        <div class="kicker">Golf trips</div>
         <h3>For the trip you’ve been planning all winter.</h3>
         <p>Pick the teams, plan the rounds and the games, and the standings keep themselves. No one has to keep the spreadsheet.</p>
-        <ul><li>Ryder Cup–style team points</li><li>Season leagues, every week or whenever you play</li><li>Bonus points for birdies, long drive or closest to the pin</li></ul>
+        <ul><li>Fair teams, balanced by handicap</li><li>Standings after every round</li><li>The story of the trip, so far and at the end</li></ul>
       </div>
-      <div class="shot"><div class="phone"><img src="img/event.jpg" alt="Event standings"></div></div>
+      <div class="shot"><div class="phone"><img src="img/app-trip.jpg" alt="Trip standings and the story so far"></div></div>
+    </div>
+    <div class="show flip">
+      <div class="text">
+        <div class="kicker">Trip expenses</div>
+        <h3>Split the bills. Settle up in a tap.</h3>
+        <p>Whoever pays for the house or the green fees adds it, and everyone on the trip sees it. When it’s time to go home, Clutch Up works out who pays who.</p>
+        <ul><li>Split evenly, or leave someone out</li><li>Balances for everyone, always up to date</li><li>The fewest payments to square everyone</li></ul>
+      </div>
+      <div class="shot"><div class="phone"><img src="img/app-settle.jpg" alt="Settling up trip expenses"></div></div>
+    </div>
+    <div class="show">
+      <div class="text">
+        <div class="kicker">Seasons &amp; the Points Race</div>
+        <h3>Run your league. Crown a champion.</h3>
+        <p>Weekly, every two weeks, monthly or whenever you play. Score it by team, by player, or as a Stableford Points Race with a bonus for where you finish.</p>
+        <ul><li>Only your best rounds count</li><li>Standings for each half and the full season</li><li>Lock it in at the end and crown the champion</li></ul>
+      </div>
+      <div class="shot"><div class="phone"><img src="img/app-champion.jpg" alt="The Points Race champion"></div></div>
     </div>
   </div>
 </section>
@@ -219,11 +241,11 @@
   <div class="wrap center">
     <div class="kicker">How it works</div>
     <h2>Ready before you hit the first tee.</h2>
-    <p><a href="tutorial.html" style="font-weight:700">▶ Watch the quick tour</a></p>
+    <p><a href="tutorial.html" style="font-weight:700">▶ Watch the how-to videos</a></p>
     <div class="steps" style="text-align:left">
-      <div class="step"><h3>Add your group</h3><p>Find your friends, or just type in a name.</p></div>
-      <div class="step"><h3>Pick the game</h3><p>Course, tees, teams and format. The strokes are worked out for you.</p></div>
-      <div class="step"><h3>Go play</h3><p>Score as you go. Everyone follows along, and the result sticks around for good.</p></div>
+      <div class="step"><h3>Add your friends</h3><p>Search by name, or send the group one invite link.</p></div>
+      <div class="step"><h3>Tap Start</h3><p>A single round, a trip or a season. Pick the course and the game; the strokes are worked out for you.</p></div>
+      <div class="step"><h3>Go play</h3><p>Tap for par as you go. Everyone follows along, and the story is waiting when you finish.</p></div>
     </div>
   </div>
 </section>
@@ -231,7 +253,7 @@
 <div class="band">
   <img src="logo.png" alt="">
   <h2>See you on the first tee.</h2>
-  <p>Clutch Up Golf is free on iPhone, and in your browser on Android and computers.</p>
+  <p>Focus on your game. We’ll take care of the rest. Free on iPhone, and in your browser on Android and computers.</p>
   <a class="btn gold" href="/app/">Take me to the app →</a>
   <p style="margin-top:14px"><a href="https://apps.apple.com/app/id6833343717" style="color:inherit;font-weight:700">On iPhone? Download it on the App Store ›</a></p>
 </div>
