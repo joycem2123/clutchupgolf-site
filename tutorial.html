@@ -1,10 +1,33 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.png"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Clutch Up Golf · How it works</title>
-<style>main{max-width:520px;text-align:center}video{width:100%;max-width:420px;border-radius:18px;background:#14352A;box-shadow:0 8px 24px rgba(0,0,0,.18)}</style></head>
-<body><header><img src="logo.png" alt=""><h1>Clutch Up<sup class="tm">™</sup></h1><p>Golf</p><nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<style>main{max-width:980px;text-align:center}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:26px;text-align:left}
+.v video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#14352A;box-shadow:0 8px 24px rgba(0,0,0,.18);display:block}
+.v .t{padding:12px 4px 0}.v h3{margin:0;font-size:20px}.v .len{font-weight:500;font-size:14px;opacity:.6;margin-left:6px}.v p{margin:6px 0 0;line-height:1.45;opacity:.8}
+.tag{display:inline-block;background:#B48954;color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin-bottom:6px}
+.go{display:inline-block;margin-top:34px;background:linear-gradient(90deg,#DDBB84,#B48954);color:#14352A;font-weight:700;padding:13px 24px;border-radius:12px;text-decoration:none}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr);gap:22px}}@media(max-width:560px){.grid{grid-template-columns:1fr}.v video{max-width:360px;margin:0 auto}}</style></head>
+<body><header><img src="logo.png" alt=""><h1>Clutch Up<sup class="tm">™</sup></h1><p>Golf</p><nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a class="play" href="/app/">Play Now</a></nav></header>
 <main>
 <h2>How Clutch Up works</h2>
-<p class="muted">A few minutes on how it works: setting up a round, scoring it, and everything after. Sound on.</p>
-<video src="tutorial.mp4?v=6" poster="img/tutorial-poster.jpg" controls playsinline preload="metadata"></video>
+<p class="muted">Short videos of the app in action, from setup to the final story. Sound on.</p>
+<div class="grid">
+<article class="v">
+<video src="videos/quick-start.mp4?v=1" poster="img/howto-quick-start.jpg" controls playsinline preload="none"></video>
+<div class="t"><span class="tag">Start here</span><h3>Quick Start <span class="len">1:00</span></h3><p>Add friends, score a round with them, and get the story of the day.</p></div>
+</article>
+<article class="v">
+<video src="videos/trips.mp4?v=1" poster="img/howto-trips.jpg" controls playsinline preload="none"></video>
+<div class="t"><span class="tag" style="visibility:hidden" aria-hidden="true">·</span><h3>Trips <span class="len">1:24</span></h3><p>Plan the rounds, pick fair teams, split the bills, and follow the standings.</p></div>
+</article>
+<article class="v">
+<video src="videos/seasons.mp4?v=1" poster="img/howto-seasons.jpg" controls playsinline preload="none"></video>
+<div class="t"><span class="tag" style="visibility:hidden" aria-hidden="true">·</span><h3>Seasons <span class="len">1:00</span></h3><p>A weekly league: start each round from the season and watch the standings build.</p></div>
+</article>
+<article class="v">
+<video src="videos/points-race.mp4?v=1" poster="img/howto-points-race.jpg" controls playsinline preload="none"></video>
+<div class="t"><span class="tag">Pro</span><h3>Points Race <span class="len">1:42</span></h3><p>Stableford all season, a bonus for where you finish, best rounds count, then crown a champion.</p></div>
+</article>
+</div>
+<a class="go" href="/app/">Take me to the app →</a>
 <p class="muted" style="margin-top:18px">Questions? Email <a href="mailto:support@clutchupgolf.com">support@clutchupgolf.com</a>.</p>
 </main>
 <footer>© 2026 Clutch Up Golf</footer></body></html>

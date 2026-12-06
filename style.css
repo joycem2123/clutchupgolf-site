@@ -18,3 +18,5 @@ ul{padding-left:20px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px 40px}
 
 .tm{font-size:.42em;vertical-align:super;line-height:0;margin-left:2px;font-weight:600;opacity:.85}
+
+nav a.play{background:linear-gradient(90deg,#DDBB84,#B48954);color:#14352A;font-weight:700;padding:4px 14px;border-radius:999px;text-decoration:none}
