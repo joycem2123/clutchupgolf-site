@@ -57,6 +57,15 @@
   .soon b { display: block; font-size: 18px; line-height: 1.15; font-family: Outfit, sans-serif; }
   .soon.web { background: transparent; border: 1.5px solid currentColor; color: inherit; }
   .soon.web svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
+  .hero .wrap { grid-template-areas: "head video" "body video"; row-gap: 0; }
+  .hero-head { grid-area: head; align-self: end; }
+  .hero-body { grid-area: body; align-self: start; }
+  .hero-video { grid-area: video; justify-self: center; position: relative; width: 340px; aspect-ratio: 9 / 16; border-radius: 30px; overflow: hidden; background: #0b1f18; box-shadow: 0 30px 70px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.08); }
+  .hero-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .sound { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; border: 0; cursor: pointer; padding: 12px 20px; border-radius: 999px; font: 600 15px Outfit, sans-serif; color: var(--green); background: linear-gradient(90deg, var(--gold-light), var(--gold)); box-shadow: 0 8px 24px rgba(0,0,0,.35); white-space: nowrap; animation: pulse 2.4s ease-in-out infinite; }
+  .sound svg { width: 18px; height: 18px; }
+  @keyframes pulse { 0%, 100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.05); } }
+  @media (prefers-reduced-motion: reduce) { .sound { animation: none; } }
   .phones { position: relative; height: 560px; }
   .phone { position: absolute; width: 260px; border-radius: 38px; padding: 9px; background: #0b1f18; box-shadow: 0 30px 60px rgba(0,0,0,.45), inset 0 0 0 2px rgba(255,255,255,.08); }
   .phone img { display: block; width: 100%; border-radius: 30px; }
@@ -109,7 +118,8 @@
   @media (max-width: 900px) {
     footer a { margin: 0 16px 6px 0; display: inline-block; }
     nav .links { display: none; }
-    .hero .wrap { grid-template-columns: 1fr; padding-top: 44px; }
+    .hero .wrap { grid-template-columns: 1fr; grid-template-areas: "head" "video" "body"; row-gap: 28px; padding-top: 44px; }
+    .hero-video { width: min(300px, 78vw); }
     .phones { height: 400px; }
     .phone { width: 172px; border-radius: 28px; padding: 7px; }
     .phone img { border-radius: 22px; }
@@ -140,10 +150,19 @@
 
 <header class="hero">
   <div class="wrap">
-    <div>
+    <div class="hero-head">
       <div class="eyebrow">For your regular group</div>
       <h1>Focus on<br>your game.</h1>
       <p class="h1b"><em>We’ll take care of the rest.</em></p>
+    </div>
+    <div class="hero-video">
+      <video id="pitch" src="videos/pitch.mp4?v=1" poster="img/pitch-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Clutch Up in 60 seconds"></video>
+      <button class="sound" id="pitch-sound" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        Watch with sound
+      </button>
+    </div>
+    <div class="hero-body">
       <p class="lead">Keeping score is a chore. Clutch Up does it for your whole group: every match, bet and handicap stroke, live on everyone’s phone. Trips, seasons and the bills too. When it’s over, the story of the round is written for you.</p>
       <div class="cta">
         <a class="btn gold app" href="/app/">Take me to the app <span aria-hidden="true">→</span></a>
@@ -154,12 +173,17 @@
         <p class="note">Free to play in your browser on any phone or computer. No download needed.</p>
       </div>
     </div>
-    <div class="phones" aria-hidden="true">
-      <div class="phone a"><img src="img/app-hole18.jpg" alt=""></div>
-      <div class="phone b"><img src="img/app-results.jpg" alt=""></div>
-    </div>
   </div>
 </header>
+<script>
+  (function () {
+    var v = document.getElementById('pitch'), b = document.getElementById('pitch-sound');
+    b.addEventListener('click', function () {
+      v.muted = false; v.loop = false; v.currentTime = 0; v.controls = true; v.play();
+      b.remove();
+    });
+  })();
+</script>
 
 <section id="features">
   <div class="wrap center">
